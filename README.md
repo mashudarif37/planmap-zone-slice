@@ -2,6 +2,14 @@
 
 Extract features with a matching zoning code. Requires Node.js 18+.
 
+## How it works
+
+```text
+All zones  →  match zone = R1  →  R1 parcels only
+```
+
+![Parcels A and C match R1 and appear in the output. Parcel B has zone C2.](docs/example.png)
+
 ## Install from GitHub
 
 ```sh
