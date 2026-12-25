@@ -1,0 +1,20 @@
+{
+  "name": "planmap-zone-slice",
+  "version": "1.0.0",
+  "description": "Extract features with a matching zoning code.",
+  "license": "MIT",
+  "main": "index.js",
+  "bin": {
+    "planmap-zone-slice": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
